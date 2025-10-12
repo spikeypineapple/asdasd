@@ -4,7 +4,7 @@ export default function Hero() {
       {/* Background Video */}
       <video
         className="absolute inset-0 w-full h-full object-cover"
-        src="/wire-edm-placeholder.mp4"
+        src="/public/wire-edm-placeholder.mp4"
         autoPlay
         loop
         muted
